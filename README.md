@@ -1,0 +1,2 @@
+# lua-obfuscator
+For Lua 
